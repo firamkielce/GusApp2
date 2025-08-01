@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36327.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GusApp2", "GusApp2\GusApp2.csproj", "{12EEB065-768D-41F5-89B5-636C4730B242}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{12EEB065-768D-41F5-89B5-636C4730B242}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{12EEB065-768D-41F5-89B5-636C4730B242}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{12EEB065-768D-41F5-89B5-636C4730B242}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{12EEB065-768D-41F5-89B5-636C4730B242}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {28B713B0-1A39-434C-AD58-0908C0C2F889}
+	EndGlobalSection
+EndGlobal
